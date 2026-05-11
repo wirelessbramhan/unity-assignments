@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 977261ab388fba64da0b3cc9bb1dda44, type: 3}
+  m_Name: Editor Holder
+  m_EditorClassIdentifier: 
+  templateData:
+  - name: 
+    type: 
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+    position: {x: 0, y: 0}
+    background: {r: 0, g: 0, b: 0, a: 0}
+    outline: {r: 0, g: 0, b: 0, a: 0}
+    text: 
+    padding: 0
+    width: 0
+    textSize: 0
+    height: 0
+    childs: []
+  saves: []

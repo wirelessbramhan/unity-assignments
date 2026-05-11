@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f498d017924540de804ca39f087c8dc, type: 3}
+  m_Name: Default DataHandler
+  m_EditorClassIdentifier: 
+  UserDataSO: {fileID: 11400000, guid: a00b0bd9d48184b34938474ca73e3ae4, type: 2}
+  UserData:
+    PlayerCoins: 0
+    CurrentDay: 0
+    LastClaimTicks: 0
+    UserName: 
+  CurrentMatch:
+    match_id: 0
+    competition_title: 
+    competition_season: 
+    match_start_at: 0
+    reward: 0
+    team_a:
+      team_id: 0
+      name: 
+    team_b:
+      team_id: 0
+      name: 
+  CurrentLeague:
+    league_id: 0
+    prize_pool: 0
+    entry_fee: 0
+    team_limit: 0
+    user_team_count: 0
+    teams_joined: 0
+    prize_distribution:
+      A: 0
+      B: 0
+      C: 0
+      D: 0
+  CurrentTeam:
+    NameCode: Team 1
+    Players: []
+    Capt:
+      Name: 
+      PlayerID: 0
+      PlayerName: 
+      PlayerRole: 
+      TeamID: 0
+      FantasyRating: 0
+      TotalFantasyPoints: 0
+      PlayedLastMatch: 0
+      isChosen: 0
+    ViceCapt:
+      Name: 
+      PlayerID: 0
+      PlayerName: 
+      PlayerRole: 
+      TeamID: 0
+      FantasyRating: 0
+      TotalFantasyPoints: 0
+      PlayedLastMatch: 0
+      isChosen: 0
+  HasMaxWktKeepers: 0

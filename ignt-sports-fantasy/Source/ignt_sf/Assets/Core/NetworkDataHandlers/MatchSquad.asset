@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce806c188b48c4967843a4b11fa32cfb, type: 3}
+  m_Name: MatchSquad
+  m_EditorClassIdentifier: 
+  MatchSquadJson: {fileID: 4900000, guid: f6c240a7e58464f7e84046f908dab83d, type: 3}
+  MatchSquadResponse:
+    responseCode: 10000
+    responseMessage: Success
+    responseData:
+      match_list: []
+      squad_list:
+      - player_id: 200
+        player_name: Harry Brook
+        role: bat
+        team_id: 100
+        fantasy_rating: 8.5
+        total_fantasy_points: 149
+        played_last_match: 1
+      - player_id: 201
+        player_name: Jos Buttler
+        role: wkbat
+        team_id: 100
+        fantasy_rating: 9
+        total_fantasy_points: 172
+        played_last_match: 1
+      - player_id: 202
+        player_name: Ben Stokes
+        role: all
+        team_id: 100
+        fantasy_rating: 9.2
+        total_fantasy_points: 188
+        played_last_match: 0
+      - player_id: 203
+        player_name: Joe Root
+        role: bat
+        team_id: 100
+        fantasy_rating: 9.1
+        total_fantasy_points: 201
+        played_last_match: 1
+      - player_id: 204
+        player_name: Liam Livingstone
+        role: all
+        team_id: 100
+        fantasy_rating: 8.8
+        total_fantasy_points: 165
+        played_last_match: 1
+      - player_id: 205
+        player_name: Jofra Archer
+        role: bowl
+        team_id: 100
+        fantasy_rating: 8.6
+        total_fantasy_points: 154
+        played_last_match: 1
+      - player_id: 206
+        player_name: Mark Wood
+        role: bowl
+        team_id: 100
+        fantasy_rating: 8.4
+        total_fantasy_points: 143
+        played_last_match: 0
+      - player_id: 207
+        player_name: Adil Rashid
+        role: bowl
+        team_id: 100
+        fantasy_rating: 8.3
+        total_fantasy_points: 139
+        played_last_match: 1
+      - player_id: 208
+        player_name: Moeen Ali
+        role: all
+        team_id: 100
+        fantasy_rating: 8.7
+        total_fantasy_points: 158
+        played_last_match: 1
+      - player_id: 209
+        player_name: Jonny Bairstow
+        role: wkbat
+        team_id: 100
+        fantasy_rating: 8.9
+        total_fantasy_points: 167
+        played_last_match: 0
+      - player_id: 210
+        player_name: Chris Woakes
+        role: all
+        team_id: 100
+        fantasy_rating: 8.5
+        total_fantasy_points: 151
+        played_last_match: 1
+      - player_id: 300
+        player_name: Rohit Sharma
+        role: bat
+        team_id: 200
+        fantasy_rating: 9.5
+        total_fantasy_points: 210
+        played_last_match: 1
+      - player_id: 301
+        player_name: KL Rahul
+        role: wkbat
+        team_id: 200
+        fantasy_rating: 9
+        total_fantasy_points: 185
+        played_last_match: 1
+      - player_id: 302
+        player_name: Virat Kohli
+        role: bat
+        team_id: 200
+        fantasy_rating: 9.8
+        total_fantasy_points: 245
+        played_last_match: 1
+      - player_id: 303
+        player_name: Suryakumar Yadav
+        role: bat
+        team_id: 200
+        fantasy_rating: 9.3
+        total_fantasy_points: 198
+        played_last_match: 1
+      - player_id: 304
+        player_name: Hardik Pandya
+        role: all
+        team_id: 200
+        fantasy_rating: 9.1
+        total_fantasy_points: 176
+        played_last_match: 1
+      - player_id: 305
+        player_name: Ravindra Jadeja
+        role: all
+        team_id: 200
+        fantasy_rating: 9
+        total_fantasy_points: 182
+        played_last_match: 0
+      - player_id: 306
+        player_name: Jasprit Bumrah
+        role: bowl
+        team_id: 200
+        fantasy_rating: 9.1
+        total_fantasy_points: 198
+        played_last_match: 1
+      - player_id: 307
+        player_name: Mohammed Shami
+        role: bowl
+        team_id: 200
+        fantasy_rating: 8.8
+        total_fantasy_points: 169
+        played_last_match: 1
+      - player_id: 308
+        player_name: Kuldeep Yadav
+        role: bowl
+        team_id: 200
+        fantasy_rating: 8.6
+        total_fantasy_points: 162
+        played_last_match: 1
+      - player_id: 309
+        player_name: Ishan Kishan
+        role: wk
+        team_id: 200
+        fantasy_rating: 8.4
+        total_fantasy_points: 148
+        played_last_match: 0
+      - player_id: 310
+        player_name: Axar Patel
+        role: all
+        team_id: 200
+        fantasy_rating: 8.7
+        total_fantasy_points: 159
+        played_last_match: 1

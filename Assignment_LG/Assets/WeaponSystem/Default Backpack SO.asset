@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ac42bb56dace7a41869a6bf69d522d2, type: 3}
+  m_Name: Default Backpack SO
+  m_EditorClassIdentifier: 
+  m_ammoList:
+  - name: lightAmmo
+    m_ammoType: 0
+    m_amount: 100
+  - name: heavyAmmo
+    m_ammoType: 1
+    m_amount: 50
+  m_primaries:
+  - {fileID: 4164908080732863670, guid: 847f0d2d1bde29e48ad83b606f5fa9d5, type: 3}
+  - {fileID: 2806421184735481548, guid: 2d997c81c4e3bb141934fccb0705cd5b, type: 3}
+  m_secondary: {fileID: 7131944104855248854, guid: f655e46496339bd4cb6e0dae298178ba, type: 3}
+  _current: {fileID: 7131944104855248854, guid: f655e46496339bd4cb6e0dae298178ba, type: 3}
